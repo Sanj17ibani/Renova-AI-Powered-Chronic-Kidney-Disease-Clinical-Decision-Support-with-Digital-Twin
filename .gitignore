@@ -1,0 +1,52 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Logs and audit trails
+*.log
+*.jsonl
+hitl_audit_log.jsonl
+
+# User-generated / uploaded patient records
+data/user_profile/
+data/uploads/
+data/documents/
+data/avatar/
+
+# Large clinical datasets & raw archives (PhysioNet credentialed)
+data/mimic/raw/
+data/mimic/hosp/
+data/mimic/processed/*.csv
+data/external/
+data/raw/
+data/processed/
+*.csv.gz
+
+# Temporary directories
+tmp/
+temp/
+duckdb_temp/
+scratch/
+.ipynb_checkpoints/
+
+# IDE and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

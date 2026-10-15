@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="renovaPlumGrad" x1="10" y1="10" x2="90" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4C1D3D"/>
+      <stop offset="60%" stop-color="#852E4E"/>
+      <stop offset="100%" stop-color="#A33757"/>
+    </linearGradient>
+    <linearGradient id="renovaRoseGrad" x1="20" y1="20" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DC586D"/>
+      <stop offset="70%" stop-color="#FB9590"/>
+      <stop offset="100%" stop-color="#FFBB94"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Orbital Digital-Twin Ring (Interconnected continuous clinical data) -->
+  <ellipse cx="50" cy="50" rx="42" ry="42" stroke="#EAD1D4" stroke-width="1.75" stroke-dasharray="4 3" opacity="0.8"/>
+  
+  <!-- Dynamic Orbital Arc -->
+  <path d="M 22 26 A 42 42 0 0 1 82 32" stroke="url(#renovaRoseGrad)" stroke-width="2.75" stroke-linecap="round"/>
+  <circle cx="82" cy="32" r="3.5" fill="#DC586D" filter="url(#softGlow)"/>
+  <circle cx="22" cy="26" r="2.5" fill="#FFBB94"/>
+
+  <!-- Lower Orbital Counter-Arc -->
+  <path d="M 78 74 A 42 42 0 0 1 18 68" stroke="#852E4E" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <circle cx="18" cy="68" r="2.5" fill="#852E4E"/>
+
+  <!-- Central Renova Kidney Silhouette (Clean, anatomical yet geometric) -->
+  <!-- Left lobe & Hilum concavity -->
+  <path d="M 44 23 
+           C 62 23, 76 33, 76 50 
+           C 76 66, 62 77, 44 77 
+           C 28 77, 24 64, 25 50 
+           C 26 36, 28 23, 44 23 Z" 
+        fill="url(#renovaPlumGrad)"/>
+
+  <!-- Medial Hilum Concave Cutout (The renal pelvis / gateway) -->
+  <path d="M 28 42 
+           C 34 45, 36 55, 28 58 
+           C 31 52, 31 48, 28 42 Z" 
+        fill="#FCEDEA"/>
+
+  <!-- Twin Core Monitoring Pulse Loop (Glomerular filtration / AI Intelligence) -->
+  <path d="M 40 40 
+           C 49 35, 59 42, 57 51 
+           C 55 59, 45 61, 40 56 
+           C 36 52, 38 45, 43 43
+           C 47 41, 51 44, 50 48" 
+        fill="none" 
+        stroke="url(#renovaRoseGrad)" 
+        stroke-width="3" 
+        stroke-linecap="round"/>
+
+  <!-- Focal Glomerulus Anchor Dot -->
+  <circle cx="50" cy="48" r="2" fill="#FFF8F5"/>
+</svg>
